@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admission Sign-up Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Roll number: F2024266155</h1>
+    <h1>Name: Filza Waheed</h1>
+    <p>Admission sign-up form</p>
+  </header>
+
+  <!-- novalidate: our JavaScript does the checking instead of the browser -->
+  <form id="admissionForm" novalidate>
+    <div class="field" data-field="fullName">
+      <label for="fullName">Full name</label>
+      <input type="text" id="fullName" name="fullName">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="rollNumber">
+      <label for="rollNumber">Roll number</label>
+      <input type="text" id="rollNumber" name="rollNumber">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="email">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="mobile">
+      <label for="mobile">Mobile number</label>
+      <input type="tel" id="mobile" name="mobile" placeholder="03001234567">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="dob">
+      <label for="dob">Date of birth</label>
+      <input type="date" id="dob" name="dob">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="course">
+      <label for="course">Course</label>
+      <select id="course" name="course">
+        <option value="">Select a course</option>
+        <option>BS Computer Science</option>
+        <option>BS Software Engineering</option>
+        <option>BS Data Science</option>
+        <option>BS Artificial Intelligence</option>
+      </select>
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="gender">
+      <span class="label">Gender</span>
+      <div class="choices">
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </div>
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="interests">
+      <span class="label">Interests</span>
+      <div class="choices">
+        <label><input type="checkbox" name="interests" value="Web Development"> Web Development</label>
+        <label><input type="checkbox" name="interests" value="Cloud Computing"> Cloud Computing</label>
+        <label><input type="checkbox" name="interests" value="Databases"> Databases</label>
+        <label><input type="checkbox" name="interests" value="Networking"> Networking</label>
+      </div>
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="address">
+      <label for="address">Address or statement of purpose</label>
+      <textarea id="address" name="address" rows="4"></textarea>
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="password">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="confirmPassword">
+      <label for="confirmPassword">Confirm password</label>
+      <input type="password" id="confirmPassword" name="confirmPassword">
+      <small class="error"></small>
+    </div>
+    <div class="field" data-field="terms">
+      <span class="label">Terms</span>
+      <div class="choices">
+        <label><input type="checkbox" id="terms" name="terms"> I agree to the terms and conditions</label>
+      </div>
+      <small class="error"></small>
+    </div>
+    <div class="buttons">
+      <button type="submit" id="submitBtn">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+
+  <section aria-live="polite">
+    <p id="status"></p>
+    <pre id="response"></pre>
+  </section>
+</main>
+</body>
+</html>
